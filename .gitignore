@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 환경 / 비밀
+.env
+.env.*
+*.pem
+*.key
+*.crt
+secrets/
+
+# 데이터·DB (운영 데이터는 별도 백업, repo X)
+*.db
+*.sqlite
+*.sqlite3
+data/local/
+data/cache/
+
+# 로컬 임시
+*.log
+.DS_Store
+.idea/
+.vscode/
